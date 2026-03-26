@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Магазин | Современная техника</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <!-- ШАПКА -->
+    <header class="header">
+      <div class="container header__container">
+        <a href="#" class="logo">TechStore</a>
+        <div class="header__actions">
+          <div class="cart">
+            <span class="cart__icon">Корзина</span>
+            <span id="cartCount" class="cart__count">0</span>
+          </div>
+          <button id="themeToggle" class="theme-toggle" aria-label="Сменить тему">Тема</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ОБЛОЖКА -->
+      <section class="hero">
+        <div class="container hero__container">
+          <div class="hero__content">
+            <h1 class="hero__title">Инновации, которые меняют жизнь</h1>
+            <p class="hero__description">Смартфоны, ноутбуки, гаджеты — только лучшие модели</p>
+            <button id="heroBtn" class="btn btn--primary">Подробнее</button>
+          </div>
+          <div class="hero__image">
+            <img src="https://placehold.co/500x400/0a0a2a/white?text=Hero+Image" alt="Обложка магазина">
+          </div>
+        </div>
+      </section>
+
+      <!-- КАРТОЧКИ ТОВАРОВ -->
+      <section class="products">
+        <div class="container">
+          <h2 class="section-title">Популярные товары</h2>
+          <div class="products__grid" id="productsGrid">
+            <!-- товар 1 -->
+            <div class="product-card" data-product-id="1">
+              <div class="product-card__image">
+                <img src="https://placehold.co/300x200/1e1e2f/white?text=Смартфон+X" alt="Смартфон X">
+              </div>
+              <h3 class="product-card__title">Смартфон X</h3>
+              <p class="product-card__price">49 990 ₽</p>
+              <div class="product-card__actions">
+                <button class="btn btn--add-to-cart">Купить</button>
+                <button class="btn btn--remove-from-cart">Минус</button>
+              </div>
+            </div>
+            <!-- товар 2 -->
+            <div class="product-card" data-product-id="2">
+              <div class="product-card__image">
+                <img src="https://placehold.co/300x200/1e1e2f/white?text=Ноутбук+Pro" alt="Ноутбук Pro">
+              </div>
+              <h3 class="product-card__title">Ноутбук Pro</h3>
+              <p class="product-card__price">89 990 ₽</p>
+              <div class="product-card__actions">
+                <button class="btn btn--add-to-cart">Купить</button>
+                <button class="btn btn--remove-from-cart">Минус</button>
+              </div>
+            </div>
+            <!-- товар 3 -->
+            <div class="product-card" data-product-id="3">
+              <div class="product-card__image">
+                <img src="https://placehold.co/300x200/1e1e2f/white?text=Наушники+Air" alt="Наушники Air">
+              </div>
+              <h3 class="product-card__title">Наушники Air</h3>
+              <p class="product-card__price">12 490 ₽</p>
+              <div class="product-card__actions">
+                <button class="btn btn--add-to-cart">Купить</button>
+                <button class="btn btn--remove-from-cart">Минус</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ДОПОЛНИТЕЛЬНЫЙ ЭЛЕМЕНТ (СЛАЙДЕР) -->
+      <section class="slider-section">
+        <div class="container">
+          <h2 class="section-title">Отзывы клиентов</h2>
+          <div class="slider">
+            <button class="slider__btn slider__btn--prev" aria-label="Предыдущий">‹</button>
+            <div class="slider__track" id="sliderTrack">
+              <div class="slider__slide active">
+                <p class="review-text">«Отличный магазин! Заказал смартфон – доставили за день. Качество супер!»</p>
+                <p class="review-author">— Анна К.</p>
+              </div>
+              <div class="slider__slide">
+                <p class="review-text">«Ноутбук работает отлично, соотношение цена/качество лучшее. Рекомендую!»</p>
+                <p class="review-author">— Дмитрий В.</p>
+              </div>
+              <div class="slider__slide">
+                <p class="review-text">«Наушники – просто космос! Звук чистый, басы глубокие. Спасибо продавцу.»</p>
+                <p class="review-author">— Елена П.</p>
+              </div>
+            </div>
+            <button class="slider__btn slider__btn--next" aria-label="Следующий">›</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- БЛОК ФОРМЫ (5 вопросов) -->
+      <section class="form-section">
+        <div class="container">
+          <h2 class="section-title">Есть вопросы? Свяжитесь с нами</h2>
+          <form id="contactForm" class="contact-form">
+            <div class="form-group">
+              <label for="name">1. Ваше имя *</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">2. Email *</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="city">3. Город</label>
+              <input type="text" id="city" name="city">
+            </div>
+            <div class="form-group">
+              <label for="product">4. Какой товар вас интересует?</label>
+              <select id="product" name="product">
+                <option value="smartphone">Смартфон X</option>
+                <option value="laptop">Ноутбук Pro</option>
+                <option value="headphones">Наушники Air</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">5. Ваш вопрос или комментарий</label>
+              <textarea id="message" name="message" rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Отправить</button>
+            <div id="formMessage" class="form-message"></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+      <div class="container footer__container">
+        <div class="footer__info">
+          <p class="footer__copy">© 2025 TechStore. Все права защищены.</p>
+          <p class="footer__contacts">Тел.: +7 (999) 123-45-67 | Email: info@techstore.ru</p>
+        </div>
+        <nav class="footer__nav">
+          <a href="#">Политика конфиденциальности</a>
+          <a href="#">Доставка и оплата</a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
